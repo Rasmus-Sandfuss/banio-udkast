@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta name="robots" content="noindex, nofollow"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Kontakt Banio | Showroom i Albertslund</title>
+<meta name="description" content="Kontakt Banio på 36 30 43 62 eller info@banio.dk, eller besøg showroomet på Læhegnet 75 i Albertslund. Åbent torsdag til søndag."/>
+<link rel="canonical" href="https://www.banio.dk/kontakt/"/>
+<meta property="og:title" content="Kontakt Banio | Showroom i Albertslund"/>
+<meta property="og:description" content="Bordplader, køkkenvaske og spiseborde i keramik, skåret på mål i eget skæreri."/>
+<meta property="og:image" content="../assets/ref-4.webp"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://www.banio.dk/kontakt/"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { sand: '#F4F1EC', paper: '#FBFAF7', ink: '#1E1C1A', stone: '#6E675F', sage: '#5F7875', sagelight: '#9DB3AF', line: '#E2DDD5' },
+  fontFamily: { display: ['"Cormorant Garamond"', 'serif'], sans: ['Inter', 'sans-serif'] },
+}}}
+</script>
+<style>
+  body { font-family: Inter, sans-serif; line-height: 1.7; }
+  .display { font-family: "Cormorant Garamond", serif; letter-spacing: -0.02em; line-height: 1.05; }
+  .lift { transition: transform .5s cubic-bezier(.2,.8,.2,1), opacity .3s; }
+  .card:hover .lift { transform: scale(1.03); }
+  .link { background: linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat; transition: background-size .35s cubic-bezier(.2,.8,.2,1); }
+  .link:hover, .link:focus-visible { background-size: 100% 1px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #5F7875; outline-offset: 3px; }
+  .ph { outline: 1px dashed #5F7875; outline-offset: -1px; }
+  .tag { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+</style>
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Banio A/S",
+  "url": "https://www.banio.dk/", "telephone": "+4536304362", "email": "info@banio.dk", "foundingDate": "1989",
+  "address": { "@type": "PostalAddress", "streetAddress": "Læhegnet 75", "postalCode": "2620", "addressLocality": "Albertslund", "addressCountry": "DK" } }
+</script>
+<style>
+  /* blød rulning til links på samme side, fx "Send en forespørgsel" (William 25/11) */
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Forside", "item": "https://www.banio.dk/"}, {"@type": "ListItem", "position": 2, "name": "Kontakt", "item": "https://www.banio.dk/kontakt/"}]}</script>
+</head>
+<body class="bg-paper text-ink antialiased">
+
+<!-- menuen bliver hængende: gennemsigtig over hero, lys bjælke når man scroller -->
+<style>
+  #hdr { transition: background-color .3s, color .3s, box-shadow .3s; }
+  #hdr.solid { background: rgba(251,250,247,.96); color: #1E1C1A; box-shadow: 0 1px 0 #E2DDD5, 0 8px 24px -16px rgba(30,28,26,.25); }
+  #hdr.solid .hdr-info { display: none; }
+  #hdr.solid .hdr-logo { filter: invert(1); }
+  #hdr.solid nav { padding-top: .9rem; padding-bottom: .9rem; }
+</style>
+<header id="hdr" class="fixed inset-x-0 top-0 z-20 text-white">
+  <nav class="mx-auto grid max-w-7xl grid-cols-3 items-center px-5 py-5 transition-[padding] duration-300 md:px-10" aria-label="Hovedmenu">
+    <button id="menuBtn" class="group flex items-center gap-3 justify-self-start text-sm" aria-expanded="false" aria-controls="menu">
+      <span class="grid gap-[5px]" aria-hidden="true"><span class="block h-px w-6 bg-current transition-transform group-hover:translate-x-1"></span><span class="block h-px w-4 bg-current"></span></span>
+      <span class="tag">Menu</span>
+    </button>
+    <a href="../" class="justify-self-center" aria-label="Banio forside"><img src="../../assets/banio-logo-white.png" alt="Banio" width="142" height="28" class="hdr-logo"/></a>
+    <a href="#kontakt" class="tag link justify-self-end py-1">Kontakt</a>
+  </nav>
+</header>
+<script>
+  (() => { const h = document.getElementById('hdr'); const f = () => h.classList.toggle('solid', true); addEventListener('scroll', f, { passive: true }); f(); })();
+</script>
+
+<!-- fuldskærmsmenu: store links, billedet skifter med fade -->
+<style>
+  /* mørk marmor i baggrunden, næsten skjult */
+  #menu { background: #141311; }
+  #menu::before { content: ""; position: absolute; inset: 0; background: url(../../assets/plade-tajmahal.webp) center / cover; opacity: .14; transform: rotate(180deg); }
+  /* italiensk undertitel: dukker op i guld ved hover */
+  .it { white-space: nowrap; font-family: "Cormorant Garamond", serif; font-style: italic; color: #B99A6E; opacity: 0; transform: translateX(-6px); transition: opacity .35s, transform .45s cubic-bezier(.2,.8,.2,1); }
+  .menu-link:hover .it, .menu-link:focus-visible .it, .menu-link.on .it { opacity: 1; transform: none; }
+  .menu-link.on .name { color: #fff; }
+</style>
+<div id="menu" class="pointer-events-none fixed inset-0 z-30 text-white opacity-0 transition-opacity duration-300" aria-hidden="true">
+  <div class="relative mx-auto flex h-full max-w-7xl flex-col px-5 md:px-10">
+    <div class="grid grid-cols-3 items-center py-5">
+      <button id="menuClose" class="tag justify-self-start text-sm">Luk</button>
+      <img src="../../assets/banio-logo-white.png" alt="Banio" width="142" height="28" class="justify-self-center"/>
+      <span></span>
+    </div>
+    <div class="grid flex-1 items-center gap-10 md:grid-cols-[1fr_auto]">
+      <ol class="grid gap-1" id="menuList">
+        <li><a href="../koekkenbordplader/" data-img="../../assets/kokken-o.webp" data-cap="Calacatta Bernini · Atlas Plan" class="menu-link on flex items-baseline gap-5 py-2"><span class="tag text-white/40">01</span><span class="name display text-4xl text-white/55 transition-colors md:text-6xl">Køkkenbordplader</span><span class="it hidden text-2xl md:inline" lang="it">piani cucina</span></a></li>
+        <li><a href="../koekkenvask/" data-img="../../assets/vask-linea.webp" data-cap="Linea fra Artinox" class="menu-link flex items-baseline gap-5 py-2"><span class="tag text-white/40">02</span><span class="name display text-4xl text-white/55 transition-colors md:text-6xl">Køkkenvask</span><span class="it hidden text-2xl md:inline" lang="it">lavelli</span></a></li>
+        <li><a href="../spiseborde/" data-img="../../assets/spisebord.webp" data-cap="Travertino Pearl · Atlas Plan" class="menu-link flex items-baseline gap-5 py-2"><span class="tag text-white/40">03</span><span class="name display text-4xl text-white/55 transition-colors md:text-6xl">Spiseborde</span><span class="it hidden text-2xl md:inline" lang="it">tavoli</span></a></li>
+        <li><a href="../fliser/" data-img="../../assets/banio-fliser-stak.webp" data-cap="Fliser i Banios showroom" class="menu-link flex items-baseline gap-5 py-2"><span class="tag text-white/40">04</span><span class="name display text-4xl text-white/55 transition-colors md:text-6xl">Fliser</span><span class="it hidden text-2xl md:inline" lang="it">piastrelle</span></a></li>
+        <li><a href="../reference/" data-img="../../assets/banio-ref-karlslunde.webp" data-cap="Villa i Karlslunde · Banio" class="menu-link flex items-baseline gap-5 py-2"><span class="tag text-white/40">05</span><span class="name display text-4xl text-white/55 transition-colors md:text-6xl">Referencer</span><span class="it hidden text-2xl md:inline" lang="it">progetti</span></a></li>
+        <li><a href="../showroom/" data-img="../../assets/banio-showroom-2.webp" data-cap="Showroomet i Albertslund" class="menu-link flex items-baseline gap-5 py-2"><span class="tag text-white/40">06</span><span class="name display text-4xl text-white/55 transition-colors md:text-6xl">Om Banio</span><span class="it hidden text-2xl md:inline" lang="it">chi siamo</span></a></li>
+        <li><a href="../kontakt/" data-img="../../assets/banio-showroom-1.webp" data-cap="Læhegnet 75, Albertslund" class="menu-link flex items-baseline gap-5 py-2"><span class="tag text-white/40">07</span><span class="name display text-4xl text-white/55 transition-colors md:text-6xl">Kontakt</span><span class="it hidden text-2xl md:inline" lang="it">contatti</span></a></li>
+      </ol>
+      <!-- billedet har en stående plades proportioner (1620 × 3240) -->
+      <div class="relative hidden aspect-[3/4] h-[58vh] max-w-[28vw] justify-self-end overflow-hidden md:block">
+        <img id="menuImg" src="../../assets/kokken-o.webp" alt="" class="absolute inset-0 h-full w-full object-cover transition-opacity duration-300"/>
+      </div>
+    </div>
+    <div class="tag flex flex-wrap justify-between gap-3 border-t border-white/15 py-6 text-[10px] text-white/60">
+      <span>Læhegnet 75, 2620 Albertslund</span><span>Tor–fre 9.00–17.30 · Lør–søn 10.00–15.00</span><span>info@banio.dk · 36 30 43 62</span>
+    </div>
+  </div>
+</div>
+<script>
+  const m = document.getElementById('menu'), b = document.getElementById('menuBtn'), img = document.getElementById('menuImg');
+  const setOpen = o => { m.classList.toggle('opacity-0', !o); m.classList.toggle('pointer-events-none', !o); m.setAttribute('aria-hidden', !o); b.setAttribute('aria-expanded', o); };
+  b.onclick = () => setOpen(true);
+  document.getElementById('menuClose').onclick = () => setOpen(false);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+  document.querySelectorAll('.menu-link').forEach(a => {
+    const show = () => {
+      document.querySelectorAll('.menu-link').forEach(x => x.classList.toggle('on', x === a));
+      if (img.getAttribute('src') === a.dataset.img) return;
+      img.style.opacity = 0; setTimeout(() => { img.src = a.dataset.img; img.style.opacity = 1; }, 180);
+    };
+    a.addEventListener('mouseenter', show); a.addEventListener('focus', show); a.addEventListener('click', () => setOpen(false));
+  });
+  if (location.hash === '#menu') setOpen(true);
+</script>
+
+<main>
+  <!-- KONTAKT: showroomfoto til venstre, info + kort formular til højre, én skærm -->
+  <section class="grid pt-[60px] md:h-[calc(100vh)] md:max-h-[920px] md:min-h-[680px] md:grid-cols-2" aria-labelledby="kontakt-h1">
+    <figure class="relative h-[42vh] min-h-[280px] overflow-hidden bg-sand md:h-auto">
+      <img src="../../assets/banio-showroom-2.webp" alt="Overblik over Banios showroom i Albertslund" class="absolute inset-0 h-full w-full object-cover"/>
+      <figcaption class="tag absolute bottom-0 left-0 bg-paper/90 px-4 py-2 text-[10px] text-stone">Showroomet i Albertslund · 1.000 m²</figcaption>
+    </figure>
+    <div class="flex items-center px-5 py-12 md:px-12 lg:px-20">
+      <div class="w-full max-w-lg">
+        <h1 id="kontakt-h1" class="display text-5xl md:text-6xl">Kontakt</h1>
+        <p class="mt-3 text-stone">Kom forbi, ring eller skriv. Vi hjælper gerne med plader, mål og tilbud.</p>
+        <dl class="mt-8 border-b border-line">
+          <div class="grid grid-cols-[7.5rem_1fr] gap-4 border-t border-line py-3 text-sm"><dt class="text-stone">Showroom</dt><dd>Læhegnet 75, 2620 Albertslund <a href="https://www.google.com/maps/search/?api=1&amp;query=L%C3%A6hegnet+75%2C+2620+Albertslund" class="link ml-1 text-ink">Find vej →</a></dd></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-4 border-t border-line py-3 text-sm"><dt class="text-stone">Telefon</dt><dd><a href="tel:36304362" class="hover:text-sage">36 30 43 62</a></dd></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-4 border-t border-line py-3 text-sm"><dt class="text-stone">Mail</dt><dd><a href="mailto:info@banio.dk" class="hover:text-sage">info@banio.dk</a></dd></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-4 border-t border-line py-3 text-sm"><dt class="text-stone">Åbent</dt><dd>Tor og fre 9.00 til 17.30<br/>Lør og søn 10.00 til 15.00<br/><span class="text-stone">Man til ons lukket</span></dd></div>
+        </dl>
+        <form id="kontakt" class="mt-10 grid gap-6 sm:grid-cols-2" onsubmit="event.preventDefault()">
+          <p class="display text-2xl sm:col-span-2">Skriv til os</p>
+          <label class="block"><span class="tag text-[10px] text-stone">Navn</span><input type="text" name="navn" autocomplete="name" class="mt-1 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-2 text-base focus:border-sage focus:outline-none focus:ring-0"/></label>
+          <label class="block"><span class="tag text-[10px] text-stone">Telefon eller mail</span><input type="text" name="kontakt" autocomplete="email" class="mt-1 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-2 text-base focus:border-sage focus:outline-none focus:ring-0"/></label>
+          <label class="block sm:col-span-2"><span class="tag text-[10px] text-stone">Besked</span><textarea name="besked" rows="2" class="mt-1 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-2 text-base focus:border-sage focus:outline-none focus:ring-0 resize-y"></textarea></label>
+          <div class="flex flex-wrap items-center gap-5 sm:col-span-2"><button type="submit" class="group inline-flex items-center gap-3 bg-sage px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-ink">Send besked <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></button>
+            <a href="../koekkenbordplader/#kontakt" class="link text-sm text-stone">Skal du have et tilbud? Send dine mål</a></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+</main>
+
+<!-- FOOTER: mørk afslutning -->
+<footer class="bg-ink text-white">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <!-- fire kolonner -->
+    <div class="grid grid-cols-2 gap-x-6 gap-y-10 py-16 text-sm md:grid-cols-12">
+      <div class="col-span-2 md:col-span-4">
+        <p class="tag text-sagelight">Showroom</p>
+        <address class="mt-4 not-italic leading-7 text-white/80">Banio A/S<br/>Læhegnet 75<br/>2620 Albertslund
+          <span class="mt-3 block"><a class="link hover:text-white" href="tel:+4536304362">36 30 43 62</a><br/>
+          <a class="link hover:text-white" href="mailto:info@banio.dk">info@banio.dk</a></span>
+        </address>
+        <dl class="mt-4 grid max-w-[15rem] grid-cols-[1fr_auto] gap-y-1 text-white/80">
+          <dt class="text-white/45">Mandag–onsdag</dt><dd>Lukket</dd>
+          <dt class="text-white/45">Torsdag–fredag</dt><dd>9.00–17.30</dd>
+          <dt class="text-white/45">Lørdag–søndag</dt><dd>10.00–15.00</dd>
+        </dl>
+      </div>
+      <nav class="md:col-span-2" aria-label="Udvalg">
+        <p class="tag text-sagelight">Udvalg</p>
+        <ul class="mt-4 grid gap-2 text-white/80">
+          <li><a class="link hover:text-white" href="../koekkenbordplader/">Køkkenbordplader</a></li>
+          <li><a class="link hover:text-white" href="../koekkenvask/">Køkkenvask</a></li>
+          <li><a class="link hover:text-white" href="../spiseborde/">Spiseborde</a></li>
+          <li><a class="link hover:text-white" href="../fliser/">Fliser</a></li>
+          <li><a class="link hover:text-white" href="../skaering-af-fliser/">Skæring af fliser</a></li>
+        </ul>
+      </nav>
+      <nav class="md:col-span-2" aria-label="Banio">
+        <p class="tag text-sagelight">Banio</p>
+        <ul class="mt-4 grid gap-2 text-white/80">
+          <li><a class="link hover:text-white" href="../reference/">Referencer</a></li>
+          <li><a class="link hover:text-white" href="../showroom/">Showroom og Om Banio</a></li>
+          <li><a class="link hover:text-white" href="../blog/">Viden</a></li>
+          <li><a class="link hover:text-white" href="../kontakt/">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="col-span-2 md:col-span-4 md:justify-self-end">
+        <p class="tag text-sagelight">Italienske leverandører</p>
+        <ul class="mt-4 grid gap-2 text-white/80">
+          <li><a class="link hover:text-white" href="../leverandoerer/#atlas-plan">Atlas Plan</a></li><li><a class="link hover:text-white" href="../leverandoerer/#florim">Florim</a></li><li><a class="link hover:text-white" href="../leverandoerer/#fondovalle">Fondovalle</a></li><li><a class="link hover:text-white" href="../leverandoerer/#sant-agostino">Ceramica Sant'Agostino</a></li>
+        </ul>
+        <p class="tag mt-10 text-sagelight">Anmeldelser</p>
+        <p class="mt-4 text-base text-[#B99A6E]"><span class="stars relative inline-block leading-none tracking-[.2em]" role="img" aria-label="4,6 ud af 5 stjerner på Trustpilot"><span class="opacity-30" aria-hidden="true">★★★★★</span><span class="absolute inset-0 w-[92%] overflow-hidden whitespace-nowrap" aria-hidden="true">★★★★★</span></span></p>
+        <ul class="mt-3 grid gap-2 text-white/80">
+          <li><a class="link hover:text-white" href="https://dk.trustpilot.com/review/banio.dk">Trustpilot</a></li>
+          <li><a class="link hover:text-white" href="https://www.google.com/maps/search/?api=1&amp;query=Banio+A%2FS+L%C3%A6hegnet+75+Albertslund">Google</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- bundlinje -->
+    <div class="tag flex flex-col justify-between gap-4 border-t border-white/10 py-6 text-[10px] text-white/45 md:flex-row md:items-center">
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+        <img src="../../assets/banio-logo-white.png" alt="Banio" width="71" height="14" class="opacity-70"/>
+        <span>© Banio A/S · CVR 13204691</span>
+        <a class="link hover:text-white" href="../cookie-og-privatlivspolitik/">Cookie- og privatlivspolitik</a>
+      </div>
+      <div class="flex gap-6">
+        <a class="link hover:text-white" href="https://www.instagram.com/banio_bad/">Instagram</a>
+        <a class="link hover:text-white" href="https://www.facebook.com/banioas">Facebook</a>
+        <a class="link hover:text-white" href="https://www.linkedin.com/company/banio-a-s/">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- fast handlingsbjælke på mobil: vises efter hero, skjules ved formularen -->
+<div id="mobBar" class="fixed inset-x-0 bottom-0 z-20 grid translate-y-full grid-cols-2 border-t border-line bg-paper/95 backdrop-blur transition-transform duration-300 md:hidden" aria-label="Kontakt Banio">
+  <a href="tel:+4536304362" class="flex items-center justify-center gap-2 py-4 text-sm text-ink">Ring 36 30 43 62</a>
+  <a href="#kontakt" class="flex items-center justify-center gap-2 bg-sage py-4 text-sm text-white">Send forespørgsel →</a>
+</div>
+<script>
+  (() => {
+    const bar = document.getElementById('mobBar'), form = document.getElementById('kontakt');
+    let formVisible = false;
+    new IntersectionObserver(([e]) => { formVisible = e.isIntersecting; f(); }).observe(form);
+    const f = () => bar.classList.toggle('translate-y-full', !(scrollY > innerHeight * 0.8 && !formVisible));
+    addEventListener('scroll', f, { passive: true }); f();
+  })();
+</script>
+<script>
+  document.addEventListener('toggle', e => {
+    const d = e.target;
+    if (!(d instanceof HTMLDetailsElement) || !d.open) return;
+    d.parentElement.querySelectorAll(':scope > details[open]').forEach(o => { if (o !== d) o.open = false; });
+  }, true);
+</script>
+</body>
+</html>
