@@ -67,7 +67,7 @@ tailwind.config = { theme: { extend: {
   </nav>
 </header>
 <script>
-  (() => { const h = document.getElementById('hdr'); const f = () => h.classList.toggle('solid', scrollY > innerHeight * 0.6); addEventListener('scroll', f, { passive: true }); f(); })();
+  (() => { const h = document.getElementById('hdr'); const f = () => h.classList.toggle('solid', true); addEventListener('scroll', f, { passive: true }); f(); })();
 </script>
 
 <!-- fuldskærmsmenu: store links, billedet skifter med fade -->
@@ -126,60 +126,19 @@ tailwind.config = { theme: { extend: {
 </script>
 
 <main>
-  <!-- HERO: rolig crossfade mellem 5 billeder (kun opacity), lille H1, billedtekst pr. billede som hos Atlas Plan -->
-  <section class="relative h-[64vh] min-h-[440px] max-h-[680px] overflow-hidden bg-ink" aria-roledescription="billedserie" aria-label="Keramisk vask">
-    <div id="slides">
-      <figure class="slide absolute inset-0 opacity-100 transition-opacity duration-[1400ms] ease-in-out" data-cap="Badeværelse · Atlas Plan">
-        <img src="../../assets/bad-atlas-2.webp" alt="Håndvask skåret i keramisk bordplade i marmorlook" width="1440" height="900" class="h-full w-full object-cover"/>
-      </figure>
-      <figure class="slide absolute inset-0 opacity-0 transition-opacity duration-[1400ms] ease-in-out" data-cap="Badeværelse · Atlas Plan">
-        <img src="../../assets/bad-atlas-1.webp" alt="Badeværelse med håndvaske og bordplader i keramik i marmorlook" width="1440" height="900" class="h-full w-full object-cover"/>
-      </figure>
-    </div>
-    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-black/35"></div>
-
-    <div class="relative mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-10 md:px-10 md:pb-12">
-      <div class="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-        <div class="max-w-3xl">
-          <h1 class="display whitespace-nowrap text-[clamp(1.35rem,6.4vw,2rem)] font-semibold text-white [text-shadow:0_2px_18px_rgba(0,0,0,.35)] md:text-5xl">Keramisk vask</h1>
-          <p class="mt-3 text-base font-medium text-white [text-shadow:0_1px_10px_rgba(0,0,0,.4)]">Håndvaske til badeværelset, skræddersyet i keramik.</p>
-          <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#kontakt" class="group inline-flex items-center gap-3 border-2 border-white px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-ink active:opacity-80">Send en forespørgsel <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></a><a href="tel:36304362" class="text-sm font-semibold text-white underline decoration-white/50 underline-offset-4 transition-colors hover:decoration-white [text-shadow:0_1px_10px_rgba(0,0,0,.4)]">Ring 36 30 43 62</a></div>
-        </div>
-        <!-- billedtekst + fremdrift -->
-        <div class="w-full md:w-[32rem]">
-          <a href="#insp-sek" class="group flex items-end justify-between gap-6 text-white">
-            <span id="cap" class="min-w-0 transition-opacity duration-500">
-              <span id="capType" class="tag block text-[11px] font-semibold text-white/85">Badeværelse</span>
-              <span id="capName" class="display mt-1 block whitespace-nowrap text-[clamp(1.2rem,5.4vw,1.5rem)] leading-tight md:text-3xl font-semibold [text-shadow:0_1px_10px_rgba(0,0,0,.4)]">Atlas Plan</span>
-            </span>
-            <span class="tag shrink-0 whitespace-nowrap pb-1 font-semibold text-white transition-transform group-hover:translate-x-1">Se inspiration →</span>
-          </a>
-          <div class="mt-4 grid grid-cols-2 gap-2" id="dots">
-            <button class="dot h-6" aria-label="Billede 1"><span class="block h-[3px] w-full bg-white/45"><span class="bar block h-[3px] w-full origin-left scale-x-0 bg-white"></span></span></button>
-            <button class="dot h-6" aria-label="Billede 2"><span class="block h-[3px] w-full bg-white/45"><span class="bar block h-[3px] w-full origin-left scale-x-0 bg-white"></span></span></button>
-          </div>
-        </div>
+  <!-- HERO: delt, tekst til venstre og billede til højre -->
+  <section class="bg-paper pt-28 md:pt-32">
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 pb-14 md:grid-cols-12 md:gap-16 md:px-10 md:pb-20">
+      <div class="md:col-span-7">
+        <p class="text-xs text-stone"><a href="../" class="hover:text-ink">Forside</a> <span class="mx-1.5 text-line">/</span> Keramisk vask</p>
+        <p class="tag mt-8 text-sage">Lavet af Banio</p>
+        <h1 class="display mt-3 text-[clamp(2.6rem,9vw,5rem)] leading-[1.02] text-ink">Keramisk vask</h1>
+        <p class="mt-5 max-w-md text-lg leading-relaxed text-stone">Håndvaske til badeværelset, skræddersyet i keramik.</p>
+        <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#kontakt" class="group inline-flex w-fit items-center gap-3 border-2 border-ink px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-white active:opacity-80">Send en forespørgsel <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></a><a href="tel:36304362" class="text-sm font-semibold text-ink underline decoration-ink/30 underline-offset-4 transition-colors hover:decoration-ink">Ring 36 30 43 62</a></div>
       </div>
+      <figure class="md:col-span-5"><div class="aspect-[4/5] overflow-hidden bg-sand"><img src="../../assets/banio-vask-detalje.webp" alt="Vask skåret ned i keramisk plade i gråt marmorlook med messinghane, lavet af Banio" width="960" height="1280" class="h-full w-full object-cover"/></div><figcaption class="mt-3 text-xs text-stone">Vask skåret ned i pladen · gråt marmorlook</figcaption></figure>
     </div>
   </section>
-  <script>
-    (() => {
-      const slides = [...document.querySelectorAll('.slide')], bars = [...document.querySelectorAll('.bar')], cap = document.getElementById('cap');
-      const still = matchMedia('(prefers-reduced-motion: reduce)').matches, MS = 6000;
-      let i = 0, t;
-      const go = n => {
-        slides[i].classList.replace('opacity-100', 'opacity-0');
-        bars.forEach((b, k) => { b.style.transition = 'none'; b.style.transform = k < n ? 'scaleX(1)' : 'scaleX(0)'; });
-        i = n; slides[i].classList.replace('opacity-0', 'opacity-100');
-        const [type, name] = slides[i].dataset.cap.split(' · ');
-        cap.style.opacity = 0; setTimeout(() => { capType.textContent = type; capName.textContent = name; cap.style.opacity = 1; }, 300);
-        requestAnimationFrame(() => requestAnimationFrame(() => { bars[i].style.transition = still ? 'none' : `transform ${MS}ms linear`; bars[i].style.transform = 'scaleX(1)'; }));
-        clearTimeout(t); if (!still) t = setTimeout(() => go((i + 1) % slides.length), MS);
-      };
-      document.querySelectorAll('.dot').forEach((d, k) => d.onclick = () => go(k));
-      go(0);
-    })();
-  </script>
 
 
 
